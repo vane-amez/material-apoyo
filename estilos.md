@@ -98,6 +98,15 @@
 | `gap: 16px;`                            | `gap-4`      | `g-3` *(en `.row`)*        | Espacio entre celdas de la cuadrícula
 | `place-items: center;`           | `place-items-center`| *No existe clase directa*  | Centrar contenido dentro de las celdas Grid
 
+Clase	¿Para qué sirve?
+g-3	Agrega separación entre los elementos de la fila.
+gx-3	Define la separación horizontal.
+gy-3	Define la separación vertical.
+g-0	Elimina la separación.
+col-auto	Ajusta la columna al ancho de su contenido.
+row-cols-md-3	Define tres columnas iguales por línea desde 768 px.
+
+
 ## 9. Diseño Responsive (Puntos de Ruptura / Breakpoints)
 | CSS (`@media`)                   | Tailwind                    | Bootstrap                  | Descripción  
 | ---------------------------------| --------------------------- | -------------------------- | -----------------
